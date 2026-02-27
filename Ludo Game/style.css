@@ -1,0 +1,70 @@
+h1{
+    text-align: center;
+   margin-top: 20px;
+}
+.board{
+    height: 600px;
+    width: 600px;
+    margin: auto;
+    display: grid;
+   background-color: white;
+   grid-template-columns: repeat(15, 1fr);
+   grid-template-rows:repeat(15, 1fr); 
+}
+.box{
+    border: 1px solid #999;
+   
+}
+.redbox{
+    background-color: red;
+     
+}
+.greenbox{
+    background-color: green;
+}
+.bluebox{
+    background-color: blue;
+}
+.yellowbox{
+    background-color: yellow;
+}
+.centre-box{
+    width: 120px;
+    height: 120px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    position: absolute;
+    top: 47.4%;
+    left: 45.2%;
+    border: 1px solid gray;
+}
+.red{
+    background-color: red;
+}
+.green{
+    background-color: green;
+}
+.yellow{
+    background-color: yellow;
+}
+.blue{
+    background-color: blue;
+}
+.boxred{
+    background-color: red;
+    border: 1px solid gray;
+}
+.boxgreen
+{
+    background-color: green;
+    border: 1px solid gray;
+}
+.boxyellow{
+    background-color: yellow;
+     border: 1px solid gray;
+}
+.boxblue{
+    background-color: blue;
+     border: 1px solid gray;
+}
